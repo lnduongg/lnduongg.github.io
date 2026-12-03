@@ -1,145 +1,218 @@
 <!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1019">
-    <meta name="description"
-        content="Technical case study for You Hear That? — Unity Utility AI, CCTV rendering, Ink storytelling and performance testing.">
+    <meta name="description" content="Technical case study for You Hear That? — a solo Unity horror game featuring Utility AI, CCTV, Ink, interactions, and NavMesh navigation.">
+    <meta property="og:title" content="You Hear That? | Unity Game Development Case Study">
+    <meta property="og:description" content="A solo graduation project featuring contextual monster AI, 12 surveillance viewpoints, and branching gameplay.">
+    <meta property="og:image" content="https://lnduongg.github.io/assets/images/youhearthat/cover-nohud.png">
+    <meta property="og:image:alt" content="Forest watchtower from You Hear That?">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lnduongg.github.io/youhearthat.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://lnduongg.github.io/youhearthat.html">
     <title>You Hear That? | Luyen Ngoc Duong</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-
-<body>
+<body class="case-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-        <div class="container nav-inner"><a class="brand" href="index.html"><span class="brand-symbol">LND</span><span
-                    class="brand-sub">DEVELOPER</span></a><button class="menu-toggle" aria-label="Open navigation"
-                aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
-            <nav class="nav-links" id="primary-nav"><a href="index.html#work">Work</a><a
-                    href="index.html#skills">Skills</a><a href="index.html#about">About</a><a
-                    href="index.html#contact">Contact</a><a class="nav-resume"
-                    href="assets/files/Luyen_Ngoc_Duong_CV.pdf" target="_blank" rel="noopener">Resume ↗</a></nav>
+        <div class="container nav-inner">
+            <a class="brand" href="index.html" aria-label="Home"><span class="brand-symbol">LND</span><span class="brand-sub">DEVELOPER</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+            <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+                <a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+                <a class="nav-resume" href="assets/files/Luyen_Ngoc_Duong_CV.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+            </nav>
         </div>
     </header>
     <main id="main">
-        <section class="case-hero container"><a class="backlink" href="index.html#work">← All projects</a>
+        <section class="case-hero container" aria-labelledby="case-title">
+            <a class="backlink" href="index.html#projects">← All projects</a>
             <div class="case-header reveal">
-                <div><span class="section-kicker">FEATURED PROJECT / CASE STUDY</span>
-                    <h1>You Hear <span class="gradient-text">That?</span></h1>
-                    <p>A psychological horror experience built around surveillance, radio guidance and player decisions.
-                    </p>
+                <div>
+                    <span class="section-kicker">FEATURED PROJECT / CASE STUDY</span>
+                    <h1 id="case-title">You Hear <span class="gradient-text">That?</span></h1>
+                    <p>A first-person psychological horror game about guiding a lost camper through a dangerous forest using surveillance equipment, radio communication and player decisions.</p>
+                    <div class="tag-row case-hero-tags"><span>Unity 6</span><span>C#</span><span>URP</span><span>Ink</span><span>NavMesh</span></div>
                 </div>
-                <div class="case-meta"><span>ROLE</span><strong>Solo
-                        Developer</strong><span>YEAR</span><strong>2026</strong><span>ENGINE</span><strong>Unity 6 /
-                        C#</strong></div>
+                <dl class="case-details">
+                    <div><dt>Role</dt><dd>Solo Developer</dd></div>
+                    <div><dt>Project type</dt><dd>Graduation Project</dd></div>
+                    <div><dt>Platform</dt><dd>Windows PC</dd></div>
+                    <div><dt>Status</dt><dd>Released on itch.io</dd></div>
+                    <div><dt>Engine</dt><dd>Unity 6 / URP</dd></div>
+                    <div><dt>Year</dt><dd>2026</dd></div>
+                </dl>
             </div>
-            <div class="case-hero-image reveal"><img src="assets/images/youhearthat/cover-nohud.png"
-                    alt="Inside the watchtower in You Hear That?"></div>
-            <div class="case-actions reveal"><a class="btn btn-primary" href="https://lnduongg.itch.io/you-hear-that"
-                    target="_blank" rel="noopener noreferrer">Download on itch.io ↗</a><a class="btn btn-outline"
-                    href="https://github.com/lnduongg/You-Hear-That" target="_blank" rel="noopener noreferrer">Technical
-                    repository ↗</a><a class="btn btn-outline" href="https://www.youtube.com/watch?v=E_q-wjqsOGI"
-                    target="_blank" rel="noopener noreferrer">Gameplay video ↗</a></div>
-            <p class="language-notice">Language notice: The current game build supports Vietnamese only. English
-                localization is not available yet.</p>
+            <div class="case-hero-image reveal"><img src="assets/images/youhearthat/cover-nohud.png" alt="A forest watchtower at night" width="1920" height="1080" fetchpriority="high"></div>
+            <div class="case-actions reveal">
+                <a class="btn btn-primary" href="https://lnduongg.itch.io/you-hear-that" target="_blank" rel="noopener noreferrer">Download on itch.io ↗</a>
+                <a class="btn btn-outline" href="https://github.com/lnduongg/You-Hear-That" target="_blank" rel="noopener noreferrer">Technical repository ↗</a>
+                <a class="btn btn-outline" href="#gameplay">Gameplay showcase ↓</a>
+            </div>
+            <p class="language-notice">The current Windows build is Vietnamese only. English localization is not available yet.</p>
+            <nav class="case-jump-links" aria-label="Case study sections">
+                <span>On this page</span><a href="#gameplay">Gameplay</a><a href="#systems">Systems</a><a href="#architecture">Architecture</a><a href="#testing">Testing</a><a href="#reflection">Reflection</a>
+            </nav>
         </section>
-        <section class="section container case-content">
+
+        <section class="section container case-content" aria-label="Project overview and technical case study">
             <div class="case-intro-grid reveal">
-                <div><span class="section-kicker">THE GAME</span>
-                    <h2>A voice in the dark<span class="accent">.</span></h2>
+                <div><span class="section-kicker">THE GAME</span><h2>A voice in the dark<span class="accent">.</span></h2></div>
+                <div>
+                    <p>During a night shift in a remote watchtower, a forest ranger receives a radio call from a lost camper. The player monitors the forest, operates equipment and chooses how to guide the camper while a creature disrupts the rescue. Decisions and game state affect the ending.</p>
+                    <p>I developed the game as an individual graduation project at Thuy Loi University, with responsibility for gameplay programming, system integration and functional testing.</p>
                 </div>
-                <p>You work the night shift at a remote forest watchtower. A lost camper reaches you by radio. Monitor
-                    twelve surveillance viewpoints, study the surroundings and choose what to say as an unknown creature
-                    interferes with the rescue. Multiple endings depend on player decisions and game state.</p>
             </div>
             <div class="case-stats reveal">
                 <div><strong>12</strong><span>CCTV viewpoints</span></div>
-                <div><strong>Ink</strong><span>Branching dialogue</span></div>
-                <div><strong>AI</strong><span>Utility-scored behavior</span></div>
-                <div><strong>PC</strong><span>Playable Windows build</span></div>
+                <div><strong>1</strong><span>Shared rendering camera</span></div>
+                <div><strong>4</strong><span>Monster behavior types</span></div>
+                <div><strong>3</strong><span>Ending categories</span></div>
             </div>
-            <div class="case-system reveal">
-                <div class="system-text"><span class="section-kicker">01 / GAME AI</span>
-                    <h2>Decisions with context.</h2>
-                    <p>I implemented a utility-based monster AI: individual considerations use configurable response
-                        curves to score possible behaviors. Visibility checks help constrain when the creature
-                        repositions out of the player's view.</p>
-                    <div class="tag-row"><span>ScriptableObject</span><span>AnimationCurve</span><span>Raycasting</span>
-                    </div><a class="text-link"
-                        href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/MONSTER_AI.md" target="_blank"
-                        rel="noopener noreferrer">Read AI breakdown ↗</a>
-                </div>
-                <div class="system-media media-pad">
-                    <div class="info-schematic">
-                        <div class="schematic-node">World state + player visibility</div>
-                        <div class="schematic-arrow">↓</div>
-                        <div class="schematic-node emphasis">Consideration scores</div>
-                        <div class="schematic-arrow">↓</div>
-                        <div class="schematic-options">
-                            <span>Hide</span><span>Stalk</span><span>Interfere</span><span>JumpScare</span>
+
+            <!-- Video loads only after the visitor chooses to play it. The direct link is always available. -->
+            <section class="case-block reveal" id="gameplay" aria-labelledby="gameplay-title">
+                <div class="case-section-head"><span class="section-kicker">GAMEPLAY SHOWCASE</span><h2 id="gameplay-title">Inside the watchtower.</h2><p>See the interaction mechanics, surveillance and radio choices in action.</p></div>
+                <div class="gameplay-layout">
+                    <div>
+                        <div class="video-shell" data-video-id="E_q-wjqsOGI">
+                            <img src="assets/images/youhearthat/tower-gameplay.png" alt="Surveillance equipment and outlined interactable objects inside the watchtower" width="1362" height="763" loading="lazy">
+                            <button class="video-play" type="button" hidden aria-label="Load You Hear That? gameplay video from YouTube"><span class="play-triangle" aria-hidden="true">▶</span> Play gameplay</button>
                         </div>
-                        <p>Conceptual flow based on the implemented AI system.</p>
+                        <p class="case-small-note">The video loads from YouTube after you select Play. <a class="text-link" href="https://www.youtube.com/watch?v=E_q-wjqsOGI" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
+                    </div>
+                    <div class="gameplay-side">
+                        <figure class="case-figure"><img src="assets/images/youhearthat/cctv-screen.png" alt="Forest surveillance view displayed on the monitor" width="1361" height="766" loading="lazy"><figcaption>Monitor forest viewpoints.</figcaption></figure>
+                        <figure class="case-figure"><img src="assets/images/youhearthat/radio-dialogue.png" alt="Radio dialogue choices alongside a CCTV monitor" width="1363" height="763" loading="lazy"><figcaption>Guide the camper through radio dialogue.</figcaption></figure>
                     </div>
                 </div>
-            </div>
-            <div class="case-system reverse reveal">
+            </section>
+
+            <div class="case-section-head case-systems-heading reveal" id="systems"><span class="section-kicker">MY CONTRIBUTIONS</span><h2>Gameplay systems.</h2><p>Implementation highlights from the project.</p></div>
+            <section class="case-system reveal" aria-labelledby="ai-title">
+                <div class="system-text"><span class="section-kicker">01 / GAME AI</span>
+                    <h2 id="ai-title">Decisions with context.</h2>
+                    <p>A utility-based monster AI scores candidate behaviors using configurable considerations and response curves. Distance, visibility, time pressure and camper movement influence decisions. Visibility checks constrain repositioning while the creature can be observed.</p>
+                    <div class="tag-row"><span>ScriptableObject</span><span>AnimationCurve</span><span>Raycasting</span></div>
+                    <a class="text-link" href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/MONSTER_AI.md" target="_blank" rel="noopener noreferrer">Read AI breakdown ↗</a>
+                </div>
+                <div class="system-media media-pad">
+                    <div class="info-schematic"><div class="schematic-node">World state + player visibility</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">Consideration scores</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>Hide</span><span>Stalk</span><span>Interfere</span><span>JumpScare</span></div><p>Conceptual behavior selection flow.</p></div>
+                </div>
+            </section>
+            <section class="case-system reverse reveal" aria-labelledby="cctv-title">
                 <div class="system-text"><span class="section-kicker">02 / CCTV SYSTEM</span>
-                    <h2>Twelve views. One camera.</h2>
-                    <p>Instead of rendering twelve live cameras simultaneously, one rendering camera switches between
-                        predefined surveillance viewpoints. The output is displayed on a watchtower monitor using a
-                        Render Texture.</p>
-                    <div class="tag-row"><span>Render Texture</span><span>Camera Switching</span><span>Unity</span>
-                    </div><a class="text-link"
-                        href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/CAMERA_SYSTEM.md" target="_blank"
-                        rel="noopener noreferrer">Read camera breakdown ↗</a>
+                    <h2 id="cctv-title">Twelve views. One camera.</h2>
+                    <p>Instead of rendering twelve live cameras simultaneously, one rendering camera switches between predefined surveillance viewpoints. Its output is displayed on the watchtower monitor through a Render Texture.</p>
+                    <div class="tag-row"><span>Render Texture</span><span>Camera Switching</span><span>Unity</span></div>
+                    <a class="text-link" href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/CAMERA_SYSTEM.md" target="_blank" rel="noopener noreferrer">Read camera breakdown ↗</a>
                 </div>
-                <div class="system-media"><img src="assets/images/youhearthat/cctv-screen.png"
-                        alt="CCTV surveillance screen in the game" loading="lazy"></div>
-            </div>
-            <div class="case-system reveal">
+                <figure class="case-figure"><img src="assets/images/youhearthat/cctv-screen.png" alt="A forest viewpoint displayed on the surveillance monitor" width="1361" height="766" loading="lazy"><figcaption>Shared rendering output on the in-world monitor.</figcaption></figure>
+            </section>
+            <section class="case-system reveal" aria-labelledby="narrative-title">
                 <div class="system-text"><span class="section-kicker">03 / NARRATIVE</span>
-                    <h2>Dialogue that drives gameplay.</h2>
-                    <p>Ink dialogue tags and choices are connected to Unity game states, camper navigation, audio events
-                        and branching endings. Trust and Time Pressure influence how the experience unfolds.</p>
-                    <div class="tag-row"><span>Ink</span><span>Game State</span><span>NavMeshAgent</span></div><a
-                        class="text-link"
-                        href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/INK_INTEGRATION.md"
-                        target="_blank" rel="noopener noreferrer">Read narrative breakdown ↗</a>
+                    <h2 id="narrative-title">Dialogue that drives gameplay.</h2>
+                    <p>Ink controls the narrative branches, while C# connects tags and choices to NPC movement, audio events and gameplay state. Trust and Time Pressure help determine the rescue outcome, including Good, Bad and Secret ending categories.</p>
+                    <div class="tag-row"><span>Ink</span><span>Game State</span><span>C#</span></div>
+                    <a class="text-link" href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/INK_INTEGRATION.md" target="_blank" rel="noopener noreferrer">Read narrative breakdown ↗</a>
                 </div>
-                <div class="system-media"><img src="assets/images/youhearthat/radio-dialogue.png"
-                        alt="Radio dialogue and player choices in You Hear That?" loading="lazy"></div>
-            </div>
-            <section class="testing-block reveal">
-                <div><span class="section-kicker">04 / TESTING & PERFORMANCE</span>
-                    <h2>Measured, not overstated.</h2>
-                    <p>The graduation report records six successful functional checks and approximately <strong>60–75
-                            FPS</strong> during normal gameplay on an RTX 3050 laptop, with dips around <strong>55
-                            FPS</strong> during rapid camera switching. These are reported observations, not a
-                        controlled before/after optimization benchmark.</p><a class="text-link"
-                        href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/TESTING.md" target="_blank"
-                        rel="noopener noreferrer">Read testing notes ↗</a>
-                </div><img src="assets/images/youhearthat/profiler.png" alt="Unity Profiler screenshot from project testing"
-                    loading="lazy">
+                <div class="system-media narrative-evidence">
+                    <img src="assets/images/youhearthat/radio-dialogue.png" alt="Radio dialogue choices during gameplay" width="1363" height="763" loading="lazy">
+                    <div class="inspector-evidence"><img src="assets/images/youhearthat/game-state.png" alt="Unity inspector showing Trust and Time Pressure in Game State Manager" width="518" height="202" loading="lazy"><p>Debug view of Trust and Time Pressure.</p></div>
+                </div>
+            </section>
+            <section class="case-system reverse reveal" aria-labelledby="interaction-title">
+                <div class="system-text"><span class="section-kicker">04 / PLAYER INTERACTION</span>
+                    <h2 id="interaction-title">Context-aware interactions.</h2>
+                    <p>Players operate the equipment and objects inside the watchtower. The interaction system uses distance and look-based triggers, raycasting, outlines and in-world prompts to communicate available actions. Context changes which objects can be highlighted or operated, such as before and after sitting at the computer.</p>
+                    <div class="tag-row"><span>Raycasting</span><span>Outline</span><span>In-world UI</span><span>Interaction State</span></div>
+                </div>
+                <figure class="case-figure"><img src="assets/images/youhearthat/tower-gameplay.png" alt="White outlines on interactable equipment and furniture inside the watchtower" width="1362" height="763" loading="lazy"><figcaption>Object outlines and contextual interaction prompts.</figcaption></figure>
+            </section>
+            <section class="case-system reveal" aria-labelledby="navigation-title">
+                <div class="system-text"><span class="section-kicker">05 / NPC NAVIGATION</span>
+                    <h2 id="navigation-title">Radio-guided movement.</h2>
+                    <p>The camper follows waypoint routes using Unity's NavMeshAgent. Radio choices coordinate navigation with narrative progression, linking the player's instructions to physical movement through the forest.</p>
+                    <div class="tag-row"><span>NavMeshAgent</span><span>Waypoints</span><span>Dialogue Events</span></div>
+                </div>
+                <figure class="case-figure case-map"><img src="assets/images/youhearthat/waypoint-map.png" alt="Unity scene showing navigation areas and routes in the forest" width="930" height="722" loading="lazy"><figcaption>Forest navigation and waypoint layout in Unity.</figcaption></figure>
+            </section>
+
+            <section class="case-block reveal" id="architecture" aria-labelledby="architecture-title">
+                <div class="case-section-head"><span class="section-kicker">06 / GAMEPLAY ARCHITECTURE</span><h2 id="architecture-title">How the systems connect.</h2><p>Player actions feed surveillance and dialogue, while narrative state, movement and observation inform the monster AI.</p></div>
+                <figure class="architecture-card">
+                    <div class="architecture-scroll" tabindex="0" aria-label="Gameplay architecture diagram, horizontally scrollable on small screens">
+                        <svg class="architecture-diagram" viewBox="0 0 760 370" role="img" aria-labelledby="arch-svg-title arch-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                            <title id="arch-svg-title">Conceptual gameplay architecture</title>
+                            <desc id="arch-svg-desc">Player interaction connects to CCTV and the dialogue manager. Dialogue exchanges information with Ink and game state and triggers camper navigation. CCTV, game state and camper navigation inform monster AI, which selects a behavior.</desc>
+                            <defs><marker id="arch-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#82a7ca"/></marker></defs>
+                            <g class="arch-lines" fill="none" stroke="#82a7ca" stroke-width="1.6" marker-end="url(#arch-arrow)">
+                                <path d="M380 58 V73 H100 V94"/><path d="M380 58 V94"/>
+                                <path d="M380 144 V164 H270 V187" marker-start="url(#arch-arrow)"/><path d="M380 144 V164 H450 V187" marker-start="url(#arch-arrow)"/><path d="M380 144 V164 H650 V187"/>
+                                <path d="M100 144 V263 H370 V284"/><path d="M450 237 V263 H400 V284"/><path d="M650 237 V273 H430 V284"/>
+                                <path d="M400 332 V345"/>
+                            </g>
+                            <g class="arch-boxes" stroke="#456587" fill="#192b40" stroke-width="1.2">
+                                <rect x="280" y="10" width="200" height="48" rx="7"/><rect x="15" y="94" width="170" height="50" rx="7"/><rect x="285" y="94" width="190" height="50" rx="7"/>
+                                <rect x="195" y="187" width="150" height="50" rx="7"/><rect x="365" y="187" width="170" height="50" rx="7"/><rect x="555" y="187" width="190" height="50" rx="7"/>
+                                <rect x="255" y="284" width="290" height="48" rx="7" fill="#21405d" stroke="#75adff"/>
+                            </g>
+                            <g fill="#e0ecfa" font-size="15" font-weight="600" text-anchor="middle" font-family="system-ui, sans-serif">
+                                <text x="380" y="40">Player Interaction</text><text x="100" y="124">CCTV System</text><text x="380" y="124">Dialogue Manager</text>
+                                <text x="270" y="217">Ink Story</text><text x="450" y="208">Game State</text><text x="450" y="226" font-size="11" fill="#b1c9e3">Trust / Time Pressure</text><text x="650" y="217">Camper Navigation</text>
+                                <text x="400" y="314">Monster Utility AI</text><text x="400" y="364" font-size="12" fill="#b1c9e3">Hide · Stalk · Interfere · JumpScare</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <figcaption>Conceptual gameplay relationships, not a complete class dependency diagram. <a class="text-link" href="https://github.com/lnduongg/You-Hear-That#gameplay-architecture" target="_blank" rel="noopener noreferrer">Repository diagram ↗</a></figcaption>
+                </figure>
+            </section>
+
+            <section class="case-block reveal" aria-labelledby="challenges-title">
+                <div class="case-section-head"><span class="section-kicker">ENGINEERING CHALLENGES</span><h2 id="challenges-title">Technical decisions and trade-offs.</h2></div>
+                <div class="challenge-grid">
+                    <article><h3>Multiple surveillance viewpoints</h3><p>Use one render camera rather than twelve simultaneously active cameras. This reduces the need for concurrent camera rendering, without claiming a measured FPS improvement.</p></article>
+                    <article><h3>Contextual monster behavior</h3><p>Score candidate actions with configurable curves and restrict repositioning through visibility checks.</p></article>
+                    <article><h3>Complex branching dialogue</h3><p>Keep story branches in Ink and execute gameplay consequences in C#. This helps separate narrative content from gameplay implementation.</p></article>
+                    <article><h3>Overlapping interactive objects</h3><p>Use raycasts, object highlighting and interaction context to distinguish the currently available actions.</p></article>
+                </div>
+            </section>
+
+            <section class="case-block reveal" id="testing" aria-labelledby="testing-title">
+                <div class="case-section-head"><span class="section-kicker">07 / TESTING &amp; PERFORMANCE</span><h2 id="testing-title">Testing evidence.</h2><p>Results reported in the 2026 graduation project, not new or independently reproduced benchmarks.</p></div>
+                <div class="case-stats case-performance">
+                    <div><strong>60–75</strong><span>FPS · typical gameplay</span></div>
+                    <div><strong>~55</strong><span>FPS · rapid CCTV switching</span></div>
+                    <div><strong>6/6</strong><span>Documented functional checks</span></div>
+                    <div><strong>~1.2 GB</strong><span>Reported RAM usage</span></div>
+                </div>
+                <div class="testing-block case-testing-details">
+                    <div><h3>Test environment &amp; scope</h3><p>Acer Nitro 5 with RTX 3050 Laptop GPU, using Unity Profiler. Functional checks covered CCTV switching, lamp interaction, camper navigation, key collection, camera interference and secret-ending activation.</p><p>These checks are not a complete automated regression suite. Test settings and hardware coverage should be documented more thoroughly in a repeatable benchmark.</p><a class="text-link" href="https://github.com/lnduongg/You-Hear-That/blob/main/docs/TESTING.md" target="_blank" rel="noopener noreferrer">Read testing notes ↗</a></div>
+                    <figure class="case-figure"><img src="assets/images/youhearthat/profiler.png" alt="Unity Profiler screenshot from the graduation project" width="1500" height="832" loading="lazy"><figcaption>Profiler capture included in the graduation report.</figcaption></figure>
+                </div>
+            </section>
+            <section class="case-block reveal" id="reflection" aria-labelledby="lessons-title">
+                <div class="case-section-head"><span class="section-kicker">REFLECTION</span><h2 id="lessons-title">Lessons learned &amp; next steps.</h2></div>
+                <div class="reflection-grid">
+                    <article><h3>What I learned</h3><p>Building several dependent systems in one project taught me to coordinate AI decisions, narrative events, player interaction and game state, and to debug behavior across those boundaries.</p></article>
+                    <article><h3>Future improvements</h3><ul><li>Add English localization.</li><li>Split dialogue management into smaller responsibilities and validate tags.</li><li>Add regression tests for critical gameplay and ending paths.</li><li>Repeat performance testing across hardware and build configurations.</li></ul></article>
+                </div>
+            </section>
+            <section class="case-block case-download reveal" aria-labelledby="download-title">
+                <div><span class="section-kicker">PLAY &amp; DOCUMENTATION</span><h2 id="download-title">Try the game.</h2><p>Windows 64-bit · Keyboard and mouse · Vietnamese only</p><p>Download <code>YouHearThat.7z</code>, extract all files into a folder, then launch <code>YouHearThat.exe</code>.</p><p class="case-small-note">The public GitHub repository contains documentation and media, not the full Unity project or its third-party assets.</p></div>
+                <div class="case-actions"><a class="btn btn-primary" href="https://lnduongg.itch.io/you-hear-that" target="_blank" rel="noopener noreferrer">Download ↗</a><a class="btn btn-outline" href="https://github.com/lnduongg/You-Hear-That" target="_blank" rel="noopener noreferrer">Documentation ↗</a></div>
             </section>
         </section>
         <section class="contact-section">
-            <div class="container contact-inner">
-                <div><span class="section-kicker">NEXT STEP</span>
-                    <h2>Explore more of my <span class="gradient-text">work.</span></h2>
-                    <p>See my technical background and get in touch.</p>
-                </div>
-                <div class="contact-actions"><a class="btn btn-primary" href="index.html">Back to portfolio ↗</a></div>
-            </div>
+            <div class="container contact-inner"><div><span class="section-kicker">NEXT STEP</span><h2>Explore more of my <span class="gradient-text">work.</span></h2><p>See my technical background and other projects.</p></div><div class="contact-actions"><a class="btn btn-primary" href="index.html#projects">All projects ↗</a></div></div>
         </section>
     </main>
-    <footer class="footer">
-        <div class="container footer-inner"><span>© <span data-year>2026</span> Luyen Ngoc Duong</span><span>Built with
-                HTML · CSS · JavaScript</span><a href="#main">Back to top ↑</a></div>
-    </footer>
+    <footer class="footer"><div class="container footer-inner"><span>© <span data-year>2026</span> Luyen Ngoc Duong</span><span>HTML · CSS · JavaScript</span><a href="#main">Back to top ↑</a></div></footer>
 </body>
-
 </html>

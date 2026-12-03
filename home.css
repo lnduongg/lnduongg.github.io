@@ -427,3 +427,92 @@
         gap: 20px
     }
 }
+/* Featured game, supporting work, and compact software projects. */
+.home-lead + .home-lead { margin-top: 13px; }
+.home-game-card.is-featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    border-color: #3c5674;
+}
+.home-game-card.is-featured .home-project-thumb {
+    height: auto;
+    min-height: 330px;
+}
+.home-game-card.is-featured .home-project-thumb img {
+    position: absolute;
+    inset: 0;
+    object-position: 55% center;
+}
+.home-game-card.is-featured .home-project-content { padding: clamp(24px, 3vw, 36px); }
+.home-game-card.is-featured .home-project-content h3 { font-size: clamp(28px, 3vw, 40px); margin-bottom: 8px; }
+/* Both featured and supporting games use the same article structure. */
+.home-game-projects { display: flex; flex-direction: column; gap: 16px; }
+.home-game-projects > .home-project-group { margin: 18px 0 0; }
+.home-game-card .home-feature-label { display: none; color: #a3cbff; }
+.home-game-card.is-featured .home-feature-label { display: inline; }
+.home-game-card.is-featured .home-standard-label { display: none; }
+.home-game-card .home-standard-label { color: #8ba5c5; }
+.home-game-card:not(.is-featured) .home-project-content h3 { margin: 14px 0 10px; }
+.home-game-card:not(.is-featured) .home-project-highlights,
+.home-game-card:not(.is-featured) .home-project-type { display: none; }
+.home-game-card.is-featured .home-project-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 13px;
+    border-radius: 9px;
+    font-weight: 750;
+    background: #75adff;
+    color: #081220;
+    transition: transform .2s, background .2s;
+}
+.home-game-card.is-featured .home-project-primary:hover {
+    background: #9bc3ff;
+    color: #081220;
+    transform: translateY(-2px);
+}
+.home-project-content .home-project-type { color: #c2d7ec; margin: 0 0 13px; }
+.home-project-highlights {
+    padding-left: 17px;
+    margin: 0 0 19px;
+    color: #b4c7dc;
+    font-size: 13px;
+    line-height: 1.65;
+}
+.home-project-highlights li + li { margin-top: 5px; }
+.home-project-group {
+    margin: 34px 0 15px;
+    font-size: 17px;
+    letter-spacing: -.015em;
+    color: #dce8f8;
+}
+.home-game-card:not(.is-featured) {
+    display: grid;
+    grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr);
+}
+.home-game-card:not(.is-featured) .home-project-thumb { height: auto; min-height: 240px; }
+.home-game-card:not(.is-featured) .home-project-thumb img { position: absolute; inset: 0; object-fit: contain; }
+.home-project-content h4 { font-size: 21px; letter-spacing: -.025em; line-height: 1.25; margin: 14px 0 10px; }
+.home-software-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-software-grid .home-project-links { margin-top: auto; padding-top: 18px; }
+.home-skills-grid .home-skill-learning { font-size: 12px; color: #9ab6d8; margin-top: 9px; }
+.home-about-copy p { font-size: 15px; line-height: 1.8; color: #b4c1d1; margin: 0; }
+.home-about-copy p + p { margin-top: 14px; }
+.home-project-meta { flex-wrap: wrap; }
+.home-project-meta span { white-space: normal; }
+@media (max-width: 850px) {
+    .home-game-card.is-featured { grid-template-columns: 1fr; }
+    .home-game-card.is-featured .home-project-thumb { min-height: 0; aspect-ratio: 16 / 9; }
+    .home-game-card:not(.is-featured) { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); }
+}
+@media (max-width: 650px) {
+    .home-game-card:not(.is-featured), .home-software-grid { grid-template-columns: 1fr; }
+    .home-game-card:not(.is-featured) .home-project-thumb { min-height: 0; aspect-ratio: 3 / 2; }
+    .home-game-card.is-featured .home-project-content { padding: 22px; }
+    .home-project-group { margin-top: 26px; }
+    .home-game-projects > .home-project-group { margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .home-project-thumb img { transition: none; }
+    .home-project-thumb:hover img { transform: none; }
+}

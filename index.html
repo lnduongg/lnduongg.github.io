@@ -9,8 +9,13 @@
     content="Luyen Ngoc Duong — Unity Developer. Selected game development and software projects, skills, and contact information.">
   <meta property="og:title" content="Luyen Ngoc Duong | Unity Developer">
   <meta property="og:description" content="Game development and software projects by Luyen Ngoc Duong.">
-  <meta property="og:image" content="assets/images/youhearthat/youhearthat//tower-gameplay.png">
-  <title>Luyen Ngoc Duong | Developer Portfolio</title>
+  <meta property="og:image" content="https://lnduongg.github.io/assets/images/youhearthat/cover-nohud.png">
+  <meta property="og:image:alt" content="Forest watchtower from You Hear That?">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lnduongg.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://lnduongg.github.io/">
+  <title>Luyen Ngoc Duong | Unity Developer</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="home.css">
@@ -41,92 +46,115 @@
       <div>
         <p class="home-eyebrow">UNITY DEVELOPER / GAMEPLAY PROGRAMMER</p>
         <h1>Luyen Ngoc Duong</h1>
-        <p class="home-lead">Information Technology graduate with experience building Unity gameplay systems and
-          software applications.</p>
+        <p class="home-lead">Information Technology graduate focused on Unity and C# game development, with hands-on
+          experience in gameplay
+          programming, game AI, interactive systems, and narrative-driven games.</p>
+        <p class="home-lead">Passionate about building playable games, solving technical challenges, and developing
+          independent game projects.</p>
         <div class="home-actions">
           <a class="btn btn-primary" href="#projects">View projects ↘</a>
           <a class="btn btn-outline" href="assets/files/Luyen_Ngoc_Duong_CV.pdf" target="_blank"
             rel="noopener noreferrer">Resume ↗</a>
+          <a class="btn btn-outline" href="https://github.com/lnduongg" target="_blank" rel="noopener noreferrer">GitHub
+            ↗</a>
         </div>
       </div>
       <div class="home-info" aria-label="Quick details">
         <div><span>Focus</span><strong>Unity / C# / Gameplay</strong></div>
-        <div><span>Location</span><strong>Vietnam</strong></div>
+        <div><span>Availability</span><strong>Intern / Fresher</strong></div>
         <div><span>Education</span><strong>Thuy Loi University · 2026</strong></div>
       </div>
     </section>
 
-    <section class="container home-section" id="projects">
+    <section class="container home-section" id="projects" aria-labelledby="projects-title">
       <div class="home-section-title">
-        <h2>Projects</h2>
+        <h2 id="projects-title">Projects</h2>
+        <span>Selected game development &amp; software work</span>
       </div>
-      <div class="home-project-grid">
-
-        <!-- Mara Hekate Escaping -->
-        <article class="home-project-card">
-          <a class="home-project-thumb" aria-label="You Hear That? case study"><img
-              src="assets/images/marahekateescaping/mainmenu.png" alt="Mara Hekate Escaping main menu"
-              loading="eager"></a>
+      <div class="home-game-projects" data-game-projects>
+        <article class="home-project-card home-game-card is-featured">
+          <a class="home-project-thumb" href="youhearthat.html" aria-label="Read the You Hear That? case study">
+            <img src="assets/images/youhearthat/cover-nohud.png" alt="Forest watchtower in You Hear That?" width="1920"
+              height="1080" loading="eager">
+          </a>
           <div class="home-project-content">
-            <div class="home-project-meta">GAME DEVELOPMENT <span>2026</span></div>
-            <h3>Mara Hekate Escaping</h3>
-            <p>A fanmade game to support Vtuber Mara Hekate and Vtuber Thanhchan.</p>
-            <div class="home-tags"><span>Unity</span><span>C#</span><span>NavMesh</span></div>
-            <div class="home-project-links">
-              <a href="https://lnduongg.itch.io/mara-hekate-escaping" target="_blank" rel="noopener noreferrer">Download
-                ↗</a>
+            <div class="home-project-meta">
+              <span class="home-feature-label">FEATURED PROJECT</span>
+              <span class="home-standard-label">SOLO GRADUATION PROJECT</span>
+              <span>2026 · RELEASED</span>
             </div>
-        </article>
-
-        <!-- You Hear That? -->
-        <article class="home-project-card">
-          <a class="home-project-thumb" href="youhearthat.html" aria-label="You Hear That? case study"><img
-              src="assets/images/youhearthat/cover-nohud.png" alt="Watchtower in You Hear That?" loading="eager"></a>
-          <div class="home-project-content">
-            <div class="home-project-meta">GAME DEVELOPMENT <span>2026</span></div>
             <h3>You Hear That?</h3>
-            <p>A first-person psychological horror game with Utility AI, CCTV surveillance and branching dialogue.</p>
-            <div class="home-tags"><span>Unity</span><span>C#</span><span>Ink</span><span>NavMesh</span></div>
+            <p class="home-project-type">Solo graduation project · Psychological horror</p>
+            <p>A first-person horror game where a forest ranger guides a lost camper using surveillance equipment and
+              radio choices. Built with interconnected AI, dialogue, navigation and interaction systems.</p>
+            <ul class="home-project-highlights">
+              <li>Utility-based monster AI with visibility-aware behaviors</li>
+              <li>12 CCTV viewpoints served by one rendering camera</li>
+              <li>Ink-driven dialogue, game state and multiple endings</li>
+            </ul>
+            <div class="home-tags"><span>Unity
+                6</span><span>C#</span><span>URP</span><span>Ink</span><span>NavMesh</span></div>
             <div class="home-project-links">
-              <a href="youhearthat.html">Case study ↗</a>
+              <a class="home-project-primary" href="youhearthat.html">Technical case study ↗</a>
               <a href="https://lnduongg.itch.io/you-hear-that" target="_blank" rel="noopener noreferrer">Download ↗</a>
-              <a href="https://github.com/lnduongg/You-Hear-That" target="_blank" rel="noopener noreferrer">Github ↗</a>
+              <a href="https://github.com/lnduongg/You-Hear-That" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
-            <p class="home-section-note">Technical documentation and the playable Windows build are available in the
-              case study. </p>
           </div>
         </article>
 
+        <h3 class="home-project-group" data-other-games-heading>Other game projects</h3>
+        <article class="home-project-card home-game-card">
+          <a class="home-project-thumb" href="https://lnduongg.itch.io/mara-hekate-escaping" target="_blank"
+            rel="noopener noreferrer" aria-label="Mara Hekate Escaping on itch.io">
+            <img src="assets/images/marahekateescaping/mainmenu.png" alt="Mara Hekate Escaping main menu" width="1950"
+              height="1300" loading="lazy">
+          </a>
+          <div class="home-project-content">
+            <div class="home-project-meta">
+              <span class="home-feature-label">FEATURED PROJECT</span>
+              <span class="home-standard-label">INDEPENDENT FAN GAME</span>
+              <span>NOV 2026 · RELEASED</span>
+            </div>
+            <h3>Mara Hekate Escaping</h3>
+            <p>A small, non-commercial 3D horror survival fan game created to support VTubers Mara Hekate and Thanhchan.
+              Independently developed and published as a downloadable Windows game on itch.io.</p>
+            <div class="home-tags"><span>Unity</span><span>C#</span><span>NavMesh</span><span>Windows</span></div>
+            <div class="home-project-links">
+              <a class="home-project-primary" href="https://lnduongg.itch.io/mara-hekate-escaping" target="_blank"
+                rel="noopener noreferrer">Game page &amp; download ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Add new game articles here when playable gameplay and media are ready. -->
+      </div>
+
+      <h3 class="home-project-group">Additional software projects</h3>
+      <div class="home-project-grid home-software-grid">
         <article class="home-project-card">
-          <div class="home-project-thumb home-placeholder home-placeholder-map" aria-hidden="true"><span
-              class="placeholder-icon">▦</span><span>GIS / WEATHER</span></div>
           <div class="home-project-content">
             <div class="home-project-meta">WEB / GIS <span>ACADEMIC PROJECT</span></div>
-            <h3>GIS Weather Map</h3>
-            <p>Interactive weather map with geospatial data queries and layered geographic information.</p>
+            <h4>GIS Weather Map</h4>
+            <p>Interactive weather map with geospatial queries and layered geographic information.</p>
             <div class="home-tags"><span>JavaScript</span><span>PHP</span><span>PostGIS</span></div>
             <div class="home-project-links">
-              <a href="https://github.com/lnduongg/GIS_WeatherMap" target="_blank" rel="noopener noreferrer">Github
+              <a href="https://github.com/lnduongg/GIS_WeatherMap" target="_blank" rel="noopener noreferrer">GitHub
                 ↗</a>
             </div>
           </div>
         </article>
-
         <article class="home-project-card">
-          <div class="home-project-thumb home-placeholder home-placeholder-chat" aria-hidden="true"><span
-              class="placeholder-icon">⌘</span><span>AI / BACKEND</span></div>
           <div class="home-project-content">
             <div class="home-project-meta">SOFTWARE DEVELOPMENT <span>ACADEMIC PROJECT</span></div>
-            <h3>AI Chatbot</h3>
+            <h4>AI Chatbot</h4>
             <p>Database-backed chatbot application integrating API services and product-related data.</p>
             <div class="home-tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span></div>
             <div class="home-project-links">
-              <a href="https://github.com/lnduongg/Chatbot-AI" target="_blank" rel="noopener noreferrer">Github ↗</a>
+              <a href="https://github.com/lnduongg/Chatbot-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
           </div>
         </article>
       </div>
-      <!-- <p class="home-section-note">Technical documentation and the playable Windows build are available in the case study. Additional project demos will be linked when published.</p> -->
     </section>
 
     <!-- Skills are intentionally compact; project pages provide technical depth. -->
@@ -137,31 +165,47 @@
         </div>
         <div class="home-skills-grid">
           <div>
-            <h3>Game Development</h3>
-            <p>Unity 6, C#, Utility AI, NavMesh, Ink, Render Texture</p>
+            <h3>Engine &amp; Languages</h3>
+            <p>Unity 6, C#, Object-Oriented Programming</p>
           </div>
           <div>
-            <h3>Programming</h3>
-            <p>Python, JavaScript, PHP, SQL</p>
+            <h3>Gameplay Programming</h3>
+            <p>Interaction systems, raycasting, game state management, in-world UI</p>
           </div>
           <div>
-            <h3>Tools</h3>
-            <p>Git, GitHub, Visual Studio, Unity Profiler</p>
+            <h3>Game AI &amp; Navigation</h3>
+            <p>Utility AI, NavMesh, NavMeshAgent, waypoint navigation</p>
+          </div>
+          <div>
+            <h3>Unity Systems</h3>
+            <p>ScriptableObject, AnimationCurve, Render Texture, URP, Ink</p>
+            <p class="home-skill-learning">Currently practicing: Rigidbody2D and 2D physics</p>
+          </div>
+          <div>
+            <h3>Development &amp; Testing</h3>
+            <p>Git, GitHub, VS Code, Visual Studio, Unity Profiler</p>
+            <p class="home-skill-learning">Currently practicing: Unity Test Framework (EditMode / PlayMode)</p>
+          </div>
+          <div>
+            <h3>Additional Technologies</h3>
+            <p>Python, FastAPI, JavaScript, PHP, SQL, PostgreSQL</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Career information lives here, without a second long personal introduction. -->
+    <!-- Education, internship experience and independent game development. -->
     <section class="container home-section home-about" id="about">
       <div class="home-section-title">
         <h2>About</h2>
       </div>
       <div class="home-about-grid">
-        <p>B.Sc. in Information Technology from Thuy Loi University (2026). Developed <em>You Hear That?</em> as a solo
-          graduation project. Previously worked as a Backend Developer Intern at Hi1 (Feb–May 2025).</p>
+        <div class="home-about-copy">
+          <p>I graduated in Information Technology from Thuy Loi University in 2026 and focus on Unity and C# game
+            development. I enjoy building gameplay systems, AI behaviors and interactive experiences.</p>
+        </div>
         <div class="home-about-facts">
-          <div><span>Education</span><strong>Thuy Loi University · 2021 - 2026</strong></div>
+          <div><span>Education</span><strong>Thuy Loi University · 2021–2026</strong></div>
           <div><span>Experience</span><strong>Backend Developer Intern · Hi1 (Feb–May 2025)</strong></div>
           <div><span>Current focus</span><strong>Unity Developer Intern / Fresher</strong></div>
         </div>

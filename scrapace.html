@@ -45,17 +45,20 @@
             <div><dt>Role</dt><dd>Solo Developer</dd></div>
             <div><dt>Project type</dt><dd>Independent Game</dd></div>
             <div><dt>Platform</dt><dd>Windows x64</dd></div>
-            <div><dt>Milestone</dt><dd>Portfolio Demo v1.0.0 candidate</dd></div>
+            <div><dt>Milestone</dt><dd>Portfolio Demo v1.0.0</dd></div>
             <div><dt>Engine</dt><dd>Unity 6000.3.27f1</dd></div>
             <div><dt>Year</dt><dd>2026</dd></div>
           </dl>
         </div>
-        <div class="case-hero-image"><img src="assets/images/scrapace/title.webp" alt="Actual SCRAPACE title screen: logo, salvager ship and planet" width="1920" height="1080" fetchpriority="high"></div>
+        <div id="trailer" class="case-hero-image scrapace-trailer">
+          <iframe src="https://www.youtube-nocookie.com/embed/SwpTHT5MOjY" title="SCRAPACE official gameplay trailer — Portfolio Demo v1.0.0" width="1920" height="1080" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+        </div>
         <div class="case-actions">
-          <a class="btn btn-primary" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">Technical repository ↗</a>
+          <a class="btn btn-primary" href="https://youtu.be/SwpTHT5MOjY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+          <a class="btn btn-outline" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">Technical repository ↗</a>
           <a class="btn btn-outline" href="#systems">Gameplay systems ↓</a>
         </div>
-        <p class="language-notice">Feature scope is frozen and the owner has completed gameplay review. Final package verification is pending; no public download is linked yet.</p>
+        <p class="language-notice">Portfolio Demo v1.0.0 is tagged and verified on Windows x64. The official trailer shows actual gameplay from the demo; a public player download is not linked yet.</p>
         <nav class="case-jump-links" aria-label="Case study sections">
           <span>On this page</span><a href="#gameplay">Gameplay</a><a href="#systems">Systems</a><a href="#architecture">Architecture</a><a href="#testing">Testing</a><a href="#reflection">Reflection</a>
         </nav>
@@ -77,7 +80,7 @@
             <figure class="case-figure"><img src="assets/images/scrapace/c5.webp" width="1920" height="1080" loading="lazy" alt="C5 hangar with GS-04 and crew member near the communications room"><figcaption>Hangar and communications — crew interactions and First Shift.</figcaption></figure>
             <figure class="case-figure"><img src="assets/images/scrapace/quarters.webp" width="1920" height="1080" loading="lazy" alt="C5 Workshop connected by a bridge to the Living Quarters with crew and medical equipment"><figcaption>Workshop and living quarters — room-aware ambience and movement.</figcaption></figure>
           </div>
-          <p class="case-small-note">Actual earlier gameplay captures from the Development build; the bottom diagnostic bar is not part of the Release UI. Release flight footage will be added after capture.</p>
+          <p class="case-small-note">Actual earlier gameplay captures from the Development build; the bottom diagnostic bar is not part of the Release UI. Watch the official trailer above for footage from the Portfolio Demo.</p>
           <div class="info-schematic scrapace-loop" aria-label="Gameplay loop">
             <div class="schematic-options"><span>Prepare at C5</span><span>Launch</span><span>Pull / merge / repel</span><span>Recycle</span><span>Extract</span><span>Repair / upgrade / fund quota</span></div>
             <p>Each flight creates an economic decision before the next contract run.</p>
@@ -108,13 +111,13 @@
         <section id="testing" class="case-block" aria-labelledby="testing-title">
           <div class="case-section-head"><h2 id="testing-title">Verification and performance.</h2><p>Actual P4 Windows QA, 26 December 2026.</p></div>
           <div class="case-stats case-performance"><div><strong>279/279</strong><span>EditMode passed</span></div><div><strong>19/19</strong><span>PlayMode passed</span></div><div><strong>2/2</strong><span>Windows builds succeeded</span></div><div><strong>~276 MiB</strong><span>Release build report size</span></div></div>
-          <p>The test suites cover deterministic rules and scene integration, including slot recovery, first-shift checkpoints, terminal layout, modal input and cargo registry lifecycle. Both Development and Release builds succeeded; packaging remains pending after a generated Unity settings whitespace change.</p>
+          <p>The test suites cover deterministic rules and scene integration, including slot recovery, first-shift checkpoints, terminal layout, modal input and cargo registry lifecycle. Final QA passed all 298 tests, both Windows x64 builds, source integrity checks and Mono2x packaging. The extracted demo was manually tested and the source milestone was tagged.</p>
           <p>Earlier P2 Development profiling at 1080p on an i5-11400H / RTX 3050 Laptop GPU recorded weighted average flight rates of 138.8 FPS in the opening sector and 137.5 FPS in the sixth. Isolated long frames were recorded; this is not a universal performance guarantee or a matched before/after comparison.</p>
           <p><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/TESTING.md" target="_blank" rel="noopener noreferrer">QA evidence ↗</a> · <a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/PERFORMANCE_RELEASE.md" target="_blank" rel="noopener noreferrer">Performance and release pipeline ↗</a></p>
         </section>
         <section class="case-block" id="reflection" aria-labelledby="reflection-title">
           <div class="case-section-head"><h2 id="reflection-title">What comes next.</h2><p>The demo focuses on an end-to-end playable salvage loop, not a finished commercial campaign. All six sector profiles vary in encounter layouts and patrol composition but share some obstacle art and core mechanics. The next design phase will explore deeper station interaction, optional investigation and more distinctive environments.</p></div>
-          <div class="case-download"><div><h2>Explore the technical study.</h2><p>Production source remains private. The public repository includes system explanations, implementation tradeoffs and QA evidence; the player download will follow final release approval.</p></div><div class="case-actions"><a class="btn btn-primary" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></div>
+          <div class="case-download"><div><h2>Explore the technical study.</h2><p>Production source remains private. The public repository includes system explanations, implementation tradeoffs and QA evidence; the official gameplay trailer is available above. A public player download is not linked yet.</p></div><div class="case-actions"><a class="btn btn-primary" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></div>
         </section>
       </div>
     </main>

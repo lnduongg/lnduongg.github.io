@@ -6,6 +6,13 @@ Personal portfolio of Luyen Ngoc Duong, an Information Technology graduate focus
 
 ## Projects
 
+### SCRAPACE — featured project
+Solo Unity 6 physics-based sci-fi salvage roguelite. Portfolio Demo v1.0.0; gameplay systems, dynamic cargo clusters, seeded layouts, patrol AI, transactional persistence and 298 automated test passes.
+
+- [Technical case study](https://lnduongg.github.io/scrapace.html)
+- [Official gameplay trailer](https://youtu.be/SwpTHT5MOjY)
+- [Technical documentation](https://github.com/lnduongg/SCRAPACE)
+
 ### You Hear That?
 Solo 2026 graduation project: first-person psychological horror with utility-based monster AI, 12 CCTV viewpoints, Ink dialogue, interaction and NavMesh navigation.
 
@@ -26,10 +33,11 @@ Independent, non-commercial 3D horror fan game released for Windows in November 
 ## Website structure
 
 - `index.html`: homepage, projects, skills, about and contact.
-- `youhearthat.html`: technical case study.
+- `scrapace.html` and `youhearthat.html`: technical case studies.
+- `scrapace.css`: scoped gameplay gallery and responsive video layout.
 - `styles.css`: shared styles, navigation and case study.
 - `home.css`: homepage layout.
-- `script.js`: automatic featured-game grouping, mobile navigation, optional reveal animations, footer year and click-to-load video.
+- `script.js`: automatic featured-game grouping, mobile navigation, optional reveal animations, footer year, click-to-load trailers and viewport-controlled silent gameplay clips.
 - `assets/`: original project images, favicon and resume.
 
 ## Add a game or change the featured project
@@ -67,6 +75,6 @@ Open http://localhost:8000/ and check both pages before committing changes. The 
 Email: lnd270403@gmail.com  
 GitHub: https://github.com/lnduongg
 
-## SCRAPACE portfolio milestone
+## Media and release scope
 
-The homepage features SCRAPACE and retains You Hear That? and other projects. `scrapace.html` uses the shared responsive stylesheet with a scoped `scrapace.css`. The authentic title and C5 captures live under `assets/images/scrapace/`. C5 captures are labeled Development, not Release. The public technical repository is [lnduongg/SCRAPACE](https://github.com/lnduongg/SCRAPACE). No direct download is linked while final package/rights approval is pending; replace the pending note and add the real itch.io link only after the approved upload exists.
+The SCRAPACE homepage thumbnail, case-study posters and short clips are actual excerpts from the official Portfolio Demo trailer. WebP stills and silent MP4 clips live under `assets/images/scrapace/gameplay/`. Local clips have posters and controls, play only while visible and respect reduced-motion settings. The full YouTube trailer loads on demand. Older captures remain available in the repository but are no longer featured. No public player download is linked for SCRAPACE; the technical repository documents the verified milestone, not the private production source.

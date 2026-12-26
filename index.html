@@ -9,8 +9,8 @@
     content="Luyen Ngoc Duong — Unity Developer. Selected game development and software projects, skills, and contact information.">
   <meta property="og:title" content="Luyen Ngoc Duong | Unity Developer">
   <meta property="og:description" content="Game development and software projects by Luyen Ngoc Duong.">
-  <meta property="og:image" content="https://lnduongg.github.io/assets/images/scrapace/title.webp">
-  <meta property="og:image:alt" content="SCRAPACE title screen">
+  <meta property="og:image" content="https://lnduongg.github.io/assets/images/scrapace/gameplay/gameplay-hero.webp">
+  <meta property="og:image:alt" content="SCRAPACE gameplay: GS-04 manipulating debris at C5">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lnduongg.github.io/">
   <meta name="twitter:card" content="summary_large_image">
@@ -46,12 +46,9 @@
       <div>
         <p class="home-eyebrow">UNITY DEVELOPER / GAMEPLAY PROGRAMMER</p>
         <h1>Luyen Ngoc Duong</h1>
-        <p class="home-lead">Information Technology graduate focused on Unity and C# game development, with hands-on
-          experience in physics-driven gameplay, game AI, persistent systems, and narrative-driven games.</p>
-        <p class="home-lead">Passionate about building playable games, solving technical challenges, and developing
-          independent game projects.</p>
+        <p class="home-lead">Unity/C# gameplay developer and Information Technology graduate. I build playable 2D and 3D games with physics-driven systems, game AI, persistent state and automated testing.</p>
         <div class="home-actions">
-          <a class="btn btn-primary" href="#projects">View projects ↘</a>
+          <a class="btn btn-primary" href="#projects">View game projects ↓</a>
           <a class="btn btn-outline" href="assets/files/Luyen_Ngoc_Duong_CV.pdf" target="_blank"
             rel="noopener noreferrer">Resume ↗</a>
           <a class="btn btn-outline" href="https://github.com/lnduongg" target="_blank" rel="noopener noreferrer">GitHub
@@ -73,7 +70,7 @@
       <div class="home-game-projects" data-game-projects>
         <article class="home-project-card home-game-card is-featured">
           <a class="home-project-thumb scrapace-cover" href="scrapace.html" aria-label="Read the SCRAPACE case study">
-            <img src="assets/images/scrapace/title.webp" alt="SCRAPACE title screen with GS-04, orbital debris and a planet" width="1920" height="1080" loading="eager" fetchpriority="high">
+            <img src="assets/images/scrapace/gameplay/gameplay-hero.webp" alt="GS-04 manipulating debris at orbital station C5" width="1920" height="1080" loading="eager" fetchpriority="high">
           </a>
           <div class="home-project-content">
             <div class="home-project-meta">
@@ -83,16 +80,16 @@
             </div>
             <h3>SCRAPACE</h3>
             <p class="home-project-type">Solo project · Physics-based sci-fi salvage roguelite</p>
-            <p>Pilot an industrial salvage tug, manipulate debris with gravity, recycle valuable cargo and manage timed contracts. Explore orbital station C5 between flights.</p>
+            <p>A playable solo Unity project: manipulate drifting scrap, merge and split cargo, survive patrols and turn each salvage run into persistent ship progression.</p>
             <ul class="home-project-highlights">
-              <li>Physics2D gravity tools, dynamic cargo clusters and seeded sector layouts</li>
-              <li>Ten patrol drone roles, ship upgrades and transactional local saves</li>
+              <li>Physics2D gravity tools, dynamic cargo clusters and six seeded sector profiles</li>
+              <li>10 patrol drone roles, four upgrade paths and 20 transactional save slots</li>
               <li>298 automated tests passed; Windows x64 builds and final demo packaging verified</li>
             </ul>
             <div class="home-tags"><span>Unity 6</span><span>C#</span><span>URP 2D</span><span>Physics2D</span><span>NUnit</span></div>
             <div class="home-project-links">
-              <a class="home-project-primary" href="scrapace.html#trailer">Watch gameplay trailer ▶</a>
-              <a href="scrapace.html">Technical case study ↗</a>
+              <a class="home-project-primary" href="scrapace.html">Technical case study ↗</a>
+              <a href="scrapace.html#trailer">Watch gameplay trailer ▶</a>
               <a href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">GitHub technical study ↗</a>
             </div>
           </div>
@@ -112,8 +109,7 @@
             </div>
             <h3>You Hear That?</h3>
             <p class="home-project-type">Solo graduation project · Psychological horror</p>
-            <p>A first-person horror game where a forest ranger guides a lost camper using surveillance equipment and
-              radio choices. Built with interconnected AI, dialogue, navigation and interaction systems.</p>
+            <p>Solo graduation project: first-person horror with 12 CCTV viewpoints rendered by one camera, utility-based monster AI, and branching radio dialogue built with Ink.</p>
             <ul class="home-project-highlights">
               <li>Utility-based monster AI with visibility-aware behaviors</li>
               <li>12 CCTV viewpoints served by one rendering camera</li>
@@ -192,27 +188,27 @@
         <div class="home-skills-grid">
           <div>
             <h3>Engine &amp; Languages</h3>
-            <p>Unity 6, C#, Object-Oriented Programming</p>
+            <p>Unity 6, C#, OOP, URP / URP 2D, Prefabs, Coroutines</p>
           </div>
           <div>
             <h3>Gameplay Programming</h3>
-            <p>Rigidbody2D, Physics2D queries, input, interaction systems, game state and in-world UI</p>
+            <p>Rigidbody2D, Physics2D queries, input, interaction, procedural generation, JSON save/load</p>
           </div>
           <div>
             <h3>Game AI &amp; Navigation</h3>
-            <p>Utility AI, patrol state machines, local steering, NavMesh and waypoint navigation</p>
+            <p>Utility AI, state machines, local steering, NavMeshAgent, ScriptableObject, Ink</p>
           </div>
           <div>
             <h3>Unity Systems</h3>
-            <p>ScriptableObject, AnimationCurve, Render Texture, URP / URP 2D, Ink, JSON saves</p>
+            <p>ScriptableObject, AnimationCurve, Render Texture, in-world UI, scene transitions</p>
           </div>
           <div>
             <h3>Development &amp; Testing</h3>
-            <p>Git, GitHub, Unity Profiler, Unity Test Framework (EditMode / PlayMode), Windows x64 builds</p>
+            <p>Unity Test Framework, NUnit (EditMode / PlayMode), Unity Profiler, Git, GitHub, Windows x64 builds</p>
           </div>
           <div>
             <h3>Additional Technologies</h3>
-            <p>Python, FastAPI, JavaScript, PHP, SQL, PostgreSQL</p>
+            <p>Visual Studio, Python, FastAPI, JavaScript, PHP, SQL, PostgreSQL, REST APIs</p>
           </div>
         </div>
       </div>
@@ -225,12 +221,11 @@
       </div>
       <div class="home-about-grid">
         <div class="home-about-copy">
-          <p>I graduated in Information Technology from Thuy Loi University in 2026 and focus on Unity and C# game
-            development. I enjoy building gameplay systems, AI behaviors and interactive experiences.</p>
+          <p>I graduated from Thuy Loi University with a B.Sc. in Information Technology in 2026. My focus is gameplay programming in Unity: physics, AI, interaction, persistent systems and testing.</p>
         </div>
         <div class="home-about-facts">
           <div><span>Education</span><strong>Thuy Loi University · 2021–2026</strong></div>
-          <div><span>Experience</span><strong>Backend Developer Intern · Hi1 (Feb–May 2025)</strong></div>
+          <div><span>Experience</span><strong>Developer Intern · Hi1 (Feb–May 2025)</strong><small>Frontend development and REST API integration</small></div>
           <div><span>Current focus</span><strong>Unity Developer Intern / Fresher</strong></div>
         </div>
       </div>

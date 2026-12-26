@@ -520,3 +520,9 @@
 /* Keep the actual SCRAPACE title capture intact instead of cropping its logo. */
 .home-project-thumb.scrapace-cover { background: #080e16; }
 .home-game-card.is-featured .scrapace-cover img { object-fit: contain; object-position: center; }
+
+
+/* Keep the featured gameplay frame intact and the opening compact. */
+.home-intro { padding-top: 74px; padding-bottom: 62px; }
+.home-about-facts small { color: var(--muted); font-size: 12px; line-height: 1.5; }
+@media (max-width: 650px) { .home-intro { padding-top: 48px; padding-bottom: 42px; } }

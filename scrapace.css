@@ -16,3 +16,22 @@
 /* The official gameplay trailer occupies the same responsive 16:9 hero frame. */
 .scrapace-page .scrapace-trailer { overflow: hidden; scroll-margin-top: 100px; }
 .scrapace-page .scrapace-trailer iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+
+
+/* Gameplay evidence uses the original 16:9 frame; clips do not crop HUD or captions. */
+.scrapace-loop-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.scrapace-hub { margin-top: 24px; }
+.scrapace-page .gameplay-clip video {
+  width: 100%; height: auto; aspect-ratio: 16 / 9; display: block;
+  object-fit: contain; background: #080e16;
+}
+.scrapace-page .gameplay-clip figcaption { min-height: 58px; }
+.scrapace-page .system-media > .case-figure { border: 0; border-radius: 0; }
+.scrapace-page .scrapace-trailer .video-play { z-index: 1; }
+.scrapace-page .scrapace-trailer img { object-fit: contain; }
+@media (max-width: 950px) { .scrapace-loop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) {
+  .scrapace-loop-grid { grid-template-columns: 1fr; }
+  .scrapace-page .gameplay-clip figcaption { min-height: 0; }
+}

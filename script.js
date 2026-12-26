@@ -1,5 +1,5 @@
 (() => {
-  // Shared mobile navigation for both pages.
+  // Shared mobile navigation for all portfolio pages.
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav-links');
   if (toggle && nav) {
@@ -70,7 +70,7 @@
     button.hidden = false;
     button.addEventListener('click', () => {
       const frame = document.createElement('iframe');
-      frame.title = 'You Hear That? gameplay video';
+      frame.title = shell.dataset.videoTitle || 'Gameplay video';
       frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
       frame.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
@@ -79,4 +79,30 @@
       frame.focus();
     }, { once: true });
   });
+
+  // Silent local gameplay clips load and play only when visible. Respect
+  // reduced-motion preferences; native controls remain available for manual play.
+  const gameplayClips = document.querySelectorAll('video[data-gameplay-loop]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (gameplayClips.length && 'IntersectionObserver' in window) {
+    const clipObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const clip = entry.target;
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.55 && !reduceMotion.matches && !document.hidden) {
+          clip.muted = true;
+          clip.play().catch(() => { /* Controls and poster remain available. */ });
+        } else {
+          clip.pause();
+        }
+      }
+    }, { threshold: 0.55 });
+    gameplayClips.forEach(clip => clipObserver.observe(clip));
+    reduceMotion.addEventListener('change', () => {
+      if (reduceMotion.matches) gameplayClips.forEach(clip => clip.pause());
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) gameplayClips.forEach(clip => clip.pause());
+    });
+  }
 })();
+

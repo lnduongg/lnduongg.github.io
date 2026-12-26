@@ -9,8 +9,8 @@
     content="Luyen Ngoc Duong — Unity Developer. Selected game development and software projects, skills, and contact information.">
   <meta property="og:title" content="Luyen Ngoc Duong | Unity Developer">
   <meta property="og:description" content="Game development and software projects by Luyen Ngoc Duong.">
-  <meta property="og:image" content="https://lnduongg.github.io/assets/images/youhearthat/cover-nohud.png">
-  <meta property="og:image:alt" content="Forest watchtower from You Hear That?">
+  <meta property="og:image" content="https://lnduongg.github.io/assets/images/scrapace/title.webp">
+  <meta property="og:image:alt" content="SCRAPACE title screen">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lnduongg.github.io/">
   <meta name="twitter:card" content="summary_large_image">
@@ -47,8 +47,7 @@
         <p class="home-eyebrow">UNITY DEVELOPER / GAMEPLAY PROGRAMMER</p>
         <h1>Luyen Ngoc Duong</h1>
         <p class="home-lead">Information Technology graduate focused on Unity and C# game development, with hands-on
-          experience in gameplay
-          programming, game AI, interactive systems, and narrative-driven games.</p>
+          experience in physics-driven gameplay, game AI, persistent systems, and narrative-driven games.</p>
         <p class="home-lead">Passionate about building playable games, solving technical challenges, and developing
           independent game projects.</p>
         <div class="home-actions">
@@ -73,6 +72,33 @@
       </div>
       <div class="home-game-projects" data-game-projects>
         <article class="home-project-card home-game-card is-featured">
+          <a class="home-project-thumb scrapace-cover" href="scrapace.html" aria-label="Read the SCRAPACE case study">
+            <img src="assets/images/scrapace/title.webp" alt="SCRAPACE title screen with GS-04, orbital debris and a planet" width="1920" height="1080" loading="eager" fetchpriority="high">
+          </a>
+          <div class="home-project-content">
+            <div class="home-project-meta">
+              <span class="home-feature-label">FEATURED PROJECT</span>
+              <span class="home-standard-label">SOLO GAME PROJECT</span>
+              <span>DEC 2026 · PORTFOLIO DEMO</span>
+            </div>
+            <h3>SCRAPACE</h3>
+            <p class="home-project-type">Solo project · Physics-based sci-fi salvage roguelite</p>
+            <p>Pilot an industrial salvage tug, manipulate debris with gravity, recycle valuable cargo and manage timed contracts. Explore orbital station C5 between flights.</p>
+            <ul class="home-project-highlights">
+              <li>Physics2D gravity tools, dynamic cargo clusters and seeded sector layouts</li>
+              <li>Ten patrol drone roles, ship upgrades and transactional local saves</li>
+              <li>298 automated tests passed; both Windows build flavors succeeded in P4 QA</li>
+            </ul>
+            <div class="home-tags"><span>Unity 6</span><span>C#</span><span>URP 2D</span><span>Physics2D</span><span>NUnit</span></div>
+            <div class="home-project-links">
+              <a class="home-project-primary" href="scrapace.html">Technical case study ↗</a>
+              <a href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">GitHub technical study ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <h3 class="home-project-group" data-other-games-heading>Other game projects</h3>
+        <article class="home-project-card home-game-card">
           <a class="home-project-thumb" href="youhearthat.html" aria-label="Read the You Hear That? case study">
             <img src="assets/images/youhearthat/cover-nohud.png" alt="Forest watchtower in You Hear That?" width="1920"
               height="1080" loading="eager">
@@ -102,7 +128,6 @@
           </div>
         </article>
 
-        <h3 class="home-project-group" data-other-games-heading>Other game projects</h3>
         <article class="home-project-card home-game-card">
           <a class="home-project-thumb" href="https://lnduongg.itch.io/mara-hekate-escaping" target="_blank"
             rel="noopener noreferrer" aria-label="Mara Hekate Escaping on itch.io">
@@ -170,21 +195,19 @@
           </div>
           <div>
             <h3>Gameplay Programming</h3>
-            <p>Interaction systems, raycasting, game state management, in-world UI</p>
+            <p>Rigidbody2D, Physics2D queries, input, interaction systems, game state and in-world UI</p>
           </div>
           <div>
             <h3>Game AI &amp; Navigation</h3>
-            <p>Utility AI, NavMesh, NavMeshAgent, waypoint navigation</p>
+            <p>Utility AI, patrol state machines, local steering, NavMesh and waypoint navigation</p>
           </div>
           <div>
             <h3>Unity Systems</h3>
-            <p>ScriptableObject, AnimationCurve, Render Texture, URP, Ink</p>
-            <p class="home-skill-learning">Currently practicing: Rigidbody2D and 2D physics</p>
+            <p>ScriptableObject, AnimationCurve, Render Texture, URP / URP 2D, Ink, JSON saves</p>
           </div>
           <div>
             <h3>Development &amp; Testing</h3>
-            <p>Git, GitHub, VS Code, Visual Studio, Unity Profiler</p>
-            <p class="home-skill-learning">Currently practicing: Unity Test Framework (EditMode / PlayMode)</p>
+            <p>Git, GitHub, Unity Profiler, Unity Test Framework (EditMode / PlayMode), Windows IL2CPP builds</p>
           </div>
           <div>
             <h3>Additional Technologies</h3>

@@ -516,3 +516,7 @@
     .home-project-thumb img { transition: none; }
     .home-project-thumb:hover img { transform: none; }
 }
+
+/* Keep the actual SCRAPACE title capture intact instead of cropping its logo. */
+.home-project-thumb.scrapace-cover { background: #080e16; }
+.home-game-card.is-featured .scrapace-cover img { object-fit: contain; object-position: center; }

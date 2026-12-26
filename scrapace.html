@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1019">
+  <meta name="description" content="SCRAPACE — Unity 6 physics-based salvage roguelite by Luyen Ngoc Duong. Gameplay systems, procedural layouts, enemy AI, persistence and QA.">
+  <meta property="og:title" content="SCRAPACE | Unity Gameplay Case Study">
+  <meta property="og:description" content="A solo Unity project with gravity tools, dynamic cargo clusters, patrol AI, procedural sector layouts and a walkable orbital station.">
+  <meta property="og:image" content="https://lnduongg.github.io/assets/images/scrapace/title.webp">
+  <meta property="og:image:alt" content="SCRAPACE title screen">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lnduongg.github.io/scrapace.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://lnduongg.github.io/scrapace.html">
+  <title>SCRAPACE | Luyen Ngoc Duong</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="scrapace.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="case-page scrapace-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html" aria-label="Home"><span class="brand-symbol">LND</span><span class="brand-sub">DEVELOPER</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+            <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+                <a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+                <a class="nav-resume" href="assets/files/Luyen_Ngoc_Duong_CV.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+      <section class="case-hero container" aria-labelledby="case-title">
+        <a class="backlink" href="index.html#projects">← All projects</a>
+        <div class="case-header">
+          <div>
+            <span class="section-kicker">FEATURED PROJECT / CASE STUDY</span>
+            <h1 id="case-title">SCRAPACE<span class="accent">.</span></h1>
+            <p>Pull the wreckage. Pay your debt. A physics-based sci-fi salvage roguelite about gravity manipulation, resource management and life aboard orbital station C5.</p>
+            <div class="tag-row case-hero-tags"><span>Unity 6</span><span>C#</span><span>URP 2D</span><span>Physics2D</span><span>NUnit</span></div>
+          </div>
+          <dl class="case-details">
+            <div><dt>Role</dt><dd>Solo Developer</dd></div>
+            <div><dt>Project type</dt><dd>Independent Game</dd></div>
+            <div><dt>Platform</dt><dd>Windows x64</dd></div>
+            <div><dt>Milestone</dt><dd>Portfolio Demo v1.0.0 candidate</dd></div>
+            <div><dt>Engine</dt><dd>Unity 6000.3.27f1</dd></div>
+            <div><dt>Year</dt><dd>2026</dd></div>
+          </dl>
+        </div>
+        <div class="case-hero-image"><img src="assets/images/scrapace/title.webp" alt="Actual SCRAPACE title screen: logo, salvager ship and planet" width="1920" height="1080" fetchpriority="high"></div>
+        <div class="case-actions">
+          <a class="btn btn-primary" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">Technical repository ↗</a>
+          <a class="btn btn-outline" href="#systems">Gameplay systems ↓</a>
+        </div>
+        <p class="language-notice">Feature scope is frozen and the owner has completed gameplay review. Final package verification is pending; no public download is linked yet.</p>
+        <nav class="case-jump-links" aria-label="Case study sections">
+          <span>On this page</span><a href="#gameplay">Gameplay</a><a href="#systems">Systems</a><a href="#architecture">Architecture</a><a href="#testing">Testing</a><a href="#reflection">Reflection</a>
+        </nav>
+      </section>
+      <div class="section container case-content">
+        <section class="case-intro-grid" aria-labelledby="overview-title">
+          <div><span class="section-kicker">THE GAME</span><h2 id="overview-title">Gravity is your tool<span class="accent">.</span></h2></div>
+          <div><p>Pilot GS-04 through a debris field, pull scrap into cargo clusters, use charged repel to clear hazards and return recovered material to a recycler. The haul funds contract quotas, repairs and upgrades.</p><p>Between runs, explore C5 on foot, meet crew members and discover optional signals. I developed the gameplay systems, integrated the simulation and presentation, and maintained the Windows QA pipeline.</p></div>
+        </section>
+        <div class="case-stats" aria-label="Implemented systems">
+          <div><strong>6</strong><span>Sector profiles</span></div>
+          <div><strong>10</strong><span>Patrol drone roles</span></div>
+          <div><strong>4</strong><span>Ship upgrade paths</span></div>
+          <div><strong>20</strong><span>Local campaign slots</span></div>
+        </div>
+        <section id="gameplay" class="case-block" aria-labelledby="gameplay-title">
+          <div class="case-section-head"><span class="section-kicker">GAMEPLAY</span><h2 id="gameplay-title">Life on C5.</h2><p>Salvage shifts alternate with preparation, crew interaction and on-foot exploration.</p></div>
+          <div class="scrapace-gallery">
+            <figure class="case-figure"><img src="assets/images/scrapace/c5.webp" width="1920" height="1080" loading="lazy" alt="C5 hangar with GS-04 and crew member near the communications room"><figcaption>Hangar and communications — crew interactions and First Shift.</figcaption></figure>
+            <figure class="case-figure"><img src="assets/images/scrapace/quarters.webp" width="1920" height="1080" loading="lazy" alt="C5 Workshop connected by a bridge to the Living Quarters with crew and medical equipment"><figcaption>Workshop and living quarters — room-aware ambience and movement.</figcaption></figure>
+          </div>
+          <p class="case-small-note">Actual earlier gameplay captures from the Development build; the bottom diagnostic bar is not part of the Release UI. Release flight footage will be added after capture.</p>
+          <div class="info-schematic scrapace-loop" aria-label="Gameplay loop">
+            <div class="schematic-options"><span>Prepare at C5</span><span>Launch</span><span>Pull / merge / repel</span><span>Recycle</span><span>Extract</span><span>Repair / upgrade / fund quota</span></div>
+            <p>Each flight creates an economic decision before the next contract run.</p>
+          </div>
+        </section>
+        <div class="case-section-head case-systems-heading" id="systems"><span class="section-kicker">MY CONTRIBUTIONS</span><h2>Gameplay systems.</h2></div>
+        <section class="case-system" aria-labelledby="physics-title">
+          <div class="system-text"><h2 id="physics-title">Physics-driven gravity tools.</h2><p>Continuous pull forces run in physics time; release input queues a charged impulse. Reused query buffers and rigidbody deduplication prevent multi-collider cargo from receiving the same force twice. Cluster operations preserve individual fragments, mass and base value.</p><div class="tag-row"><span>Rigidbody2D</span><span>Physics2D</span><span>Compound colliders</span></div><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/GRAVITY_SYSTEM.md" target="_blank" rel="noopener noreferrer">Gravity system ↗</a> · <a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/SCRAP_CLUSTER_SYSTEM.md" target="_blank" rel="noopener noreferrer">Cluster system ↗</a></div>
+          <div class="system-media media-pad"><div class="info-schematic"><div class="schematic-node">Input / charge</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">FixedUpdate · deduplicated force queries</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>Pull</span><span>Repel</span><span>Merge / split</span></div><p>Conceptual simulation boundary.</p></div></div>
+        </section>
+        <section class="case-system reverse" aria-labelledby="sector-title">
+          <div class="system-text"><h2 id="sector-title">Varied runs, controlled budgets.</h2><p>Campaign, contract, run and retry seed the layout. Independent random streams keep wreck placement, patrol selection and other generation decisions separate. The gate changes sector each run; conservative obstacle spacing preserves a safe area around C5. Exact-budget scrap generation maintains economic opportunity.</p><div class="tag-row"><span>Seeded generation</span><span>Constraint checks</span><span>Economy rules</span></div><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/CONTRACT_SYSTEM.md" target="_blank" rel="noopener noreferrer">Contract and layout study ↗</a></div>
+          <div class="system-media media-pad"><div class="info-schematic"><div class="schematic-node">Campaign + contract + run + retry</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">Layout seed</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>Wrecks</span><span>Patrols</span><span>Scrap</span><span>Art</span></div><p>Independent streams; bounded placement search.</p></div></div>
+        </section>
+        <section class="case-system" aria-labelledby="drone-title">
+          <div class="system-text"><h2 id="drone-title">Patrols with readable pressure.</h2><p>Ten drone roles use local steering, C5 avoidance and an independent aggression lifecycle. Group pursuit limits and recent-hit resistance prevent continuous crowding or indefinite repel abuse. The tutorial credits actual drone contact, applied stun and safe disengagement.</p><div class="tag-row"><span>State machine</span><span>Local navigation</span><span>Event-driven tutorial</span></div><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/DRONE_AI.md" target="_blank" rel="noopener noreferrer">Patrol AI study ↗</a></div>
+          <div class="system-media media-pad"><div class="info-schematic"><div class="schematic-node">Patrol</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">Alert → pursuit admission</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>Chase</span><span>Repel / stun</span><span>Recover</span></div><p>Conceptual aggression state flow.</p></div></div>
+        </section>
+        <section class="case-system reverse" aria-labelledby="save-title">
+          <div class="system-text"><h2 id="save-title">Progress that survives failures.</h2><p>Campaign transactions clone and validate candidate state, commit JSON with recovery support, then replace live progress. Separate protected quota and spendable inventory prevent ambiguous resource accounting. Twenty save slots keep campaigns independent; preview sessions are isolated.</p><div class="tag-row"><span>JSON</span><span>Transactional state</span><span>Backup recovery</span></div><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/SAVE_LOAD_SYSTEM.md" target="_blank" rel="noopener noreferrer">Save / load study ↗</a></div>
+          <div class="system-media media-pad"><div class="info-schematic"><div class="schematic-node">Requested transaction</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">Clone → validate → persist</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>Success: publish</span><span>Failure: preserve state</span></div></div></div>
+        </section>
+        <section class="case-block" id="architecture" aria-labelledby="architecture-title">
+          <div class="case-section-head"><h2 id="architecture-title">System boundaries.</h2><p>Transient gameplay simulation is separated from durable campaign state and UI presentation.</p></div>
+          <div class="scrapace-architecture"><div class="info-schematic"><div class="schematic-options"><span>Input / physics controllers</span><span>Patrols / sector configuration</span></div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node emphasis">Run session · cargo / recycler / extraction</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-node">Campaign economy → local save store</div><div class="schematic-arrow" aria-hidden="true">↓</div><div class="schematic-options"><span>C5 / workshop</span><span>HUD / report</span><span>Contract state</span></div><p>Conceptual ownership map, not a class diagram.</p></div></div>
+          <p><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/GAMEPLAY_ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Explore the architecture documentation ↗</a></p>
+        </section>
+        <section id="testing" class="case-block" aria-labelledby="testing-title">
+          <div class="case-section-head"><h2 id="testing-title">Verification and performance.</h2><p>Actual P4 Windows QA, 26 December 2026.</p></div>
+          <div class="case-stats case-performance"><div><strong>279/279</strong><span>EditMode passed</span></div><div><strong>19/19</strong><span>PlayMode passed</span></div><div><strong>2/2</strong><span>Windows builds succeeded</span></div><div><strong>~276 MiB</strong><span>Release build report size</span></div></div>
+          <p>The test suites cover deterministic rules and scene integration, including slot recovery, first-shift checkpoints, terminal layout, modal input and cargo registry lifecycle. Both Development and Release builds succeeded; packaging remains pending after a generated Unity settings whitespace change.</p>
+          <p>Earlier P2 Development profiling at 1080p on an i5-11400H / RTX 3050 Laptop GPU recorded weighted average flight rates of 138.8 FPS in the opening sector and 137.5 FPS in the sixth. Isolated long frames were recorded; this is not a universal performance guarantee or a matched before/after comparison.</p>
+          <p><a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/TESTING.md" target="_blank" rel="noopener noreferrer">QA evidence ↗</a> · <a class="text-link" href="https://github.com/lnduongg/SCRAPACE/blob/main/docs/PERFORMANCE_RELEASE.md" target="_blank" rel="noopener noreferrer">Performance and release pipeline ↗</a></p>
+        </section>
+        <section class="case-block" id="reflection" aria-labelledby="reflection-title">
+          <div class="case-section-head"><h2 id="reflection-title">What comes next.</h2><p>The demo focuses on an end-to-end playable salvage loop, not a finished commercial campaign. All six sector profiles vary in encounter layouts and patrol composition but share some obstacle art and core mechanics. The next design phase will explore deeper station interaction, optional investigation and more distinctive environments.</p></div>
+          <div class="case-download"><div><h2>Explore the technical study.</h2><p>Production source remains private. The public repository includes system explanations, implementation tradeoffs and QA evidence; the player download will follow final release approval.</p></div><div class="case-actions"><a class="btn btn-primary" href="https://github.com/lnduongg/SCRAPACE" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div></div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer"><div class="container footer-inner"><span>© <span data-year>2026</span> Luyen Ngoc Duong</span><a href="index.html#projects">All projects ↑</a></div></footer>
+</body>
+</html>

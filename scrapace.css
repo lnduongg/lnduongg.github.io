@@ -1,0 +1,14 @@
+/* SCRAPACE reuses the existing case-study system. Preserve the full game capture. */
+.scrapace-page .case-hero-image { aspect-ratio: 16 / 9; background: #080e16; }
+.scrapace-page .case-hero-image img { width: 100%; height: 100%; object-fit: contain; }
+.scrapace-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.scrapace-loop { margin-top: 28px; }
+.scrapace-loop .schematic-options { flex-wrap: wrap; gap: 10px; }
+.scrapace-architecture { max-width: 900px; margin-inline: auto; }
+.scrapace-page .case-performance { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.scrapace-page .case-performance strong { overflow-wrap: anywhere; }
+.scrapace-page .case-block p { line-height: 1.75; }
+@media (max-width: 760px) {
+  .scrapace-gallery { grid-template-columns: 1fr; }
+  .scrapace-page .case-performance { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

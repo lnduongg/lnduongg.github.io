@@ -66,3 +66,7 @@ Open http://localhost:8000/ and check both pages before committing changes. The 
 
 Email: lnd270403@gmail.com  
 GitHub: https://github.com/lnduongg
+
+## SCRAPACE portfolio milestone
+
+The homepage features SCRAPACE and retains You Hear That? and other projects. `scrapace.html` uses the shared responsive stylesheet with a scoped `scrapace.css`. The authentic title and C5 captures live under `assets/images/scrapace/`. C5 captures are labeled Development, not Release. The public technical repository is [lnduongg/SCRAPACE](https://github.com/lnduongg/SCRAPACE). No direct download is linked while final package/rights approval is pending; replace the pending note and add the real itch.io link only after the approved upload exists.

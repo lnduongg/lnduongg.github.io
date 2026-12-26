@@ -9,6 +9,7 @@ Personal portfolio of Luyen Ngoc Duong, an Information Technology graduate focus
 ### SCRAPACE — featured project
 Solo Unity 6 physics-based sci-fi salvage roguelite. Portfolio Demo v1.0.0; gameplay systems, dynamic cargo clusters, seeded layouts, patrol AI, transactional persistence and 298 automated test passes.
 
+- [Download the Windows demo on itch.io](https://lnduongg.itch.io/scrapace)
 - [Technical case study](https://lnduongg.github.io/scrapace.html)
 - [Official gameplay trailer](https://youtu.be/SwpTHT5MOjY)
 - [Technical documentation](https://github.com/lnduongg/SCRAPACE)
@@ -77,4 +78,4 @@ GitHub: https://github.com/lnduongg
 
 ## Media and release scope
 
-The SCRAPACE homepage thumbnail, case-study posters and short clips are actual excerpts from the official Portfolio Demo trailer. WebP stills and silent MP4 clips live under `assets/images/scrapace/gameplay/`. Local clips have posters and controls, play only while visible and respect reduced-motion settings. The full YouTube trailer loads on demand. Older captures remain available in the repository but are no longer featured. No public player download is linked for SCRAPACE; the technical repository documents the verified milestone, not the private production source.
+The SCRAPACE homepage thumbnail, case-study posters and short clips are actual excerpts from the official Portfolio Demo trailer. WebP stills and silent MP4 clips live under `assets/images/scrapace/gameplay/`. Local clips have posters and controls, play only while visible and respect reduced-motion settings. The full YouTube trailer loads on demand. Older captures remain available in the repository but are no longer featured. The Windows demo is available on itch.io. Production source remains private.
